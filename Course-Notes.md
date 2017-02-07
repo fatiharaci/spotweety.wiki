@@ -4,7 +4,8 @@
 * Create Git Repository
 * Play with an funny API
 * Trello / Boards / Github Learn
-
+* Dont put passwords on github
+* Make a time spent calculation
 
 # 14.02.2017 Course 2
 
