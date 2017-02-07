@@ -6,6 +6,7 @@
 * Trello / Boards / Github Learn
 * Dont put passwords on github
 * Make a time spent calculation
+* Create Issues for every action taken!
 
 # 14.02.2017 Course 2
 
