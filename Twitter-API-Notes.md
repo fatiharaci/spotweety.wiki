@@ -8,7 +8,6 @@ REQUIRED PACKAGES
 
 | Package       | Status        | 
 | ------------- |:-------------:| 
-
 |Django==1.9.1 | done|
 |dj-database-url==0.3.0| done|
 |gunicorn==19.1.1 | done|
