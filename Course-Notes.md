@@ -18,6 +18,7 @@ Homework:
 
 # 14.02.2017 Course 2
 * Draft Requirements and Questions
+* Twitter API is selected. Project is left with your imagination.
 
 # 21.02.2017 Course 3
 
