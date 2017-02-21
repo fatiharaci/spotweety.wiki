@@ -6,11 +6,13 @@ REQUIRED PACKAGES
 ------------------
 
 
+| Package       | Status        | 
+| ------------- |:-------------:| 
 
 |Django==1.9.1 | done|
-dj-database-url==0.3.0
-gunicorn==19.1.1
-psycopg2==2.5.1
+|dj-database-url==0.3.0| done|
+|gunicorn==19.1.1 | done|
+|psycopg2==2.5.1 | done |
 python-social-auth==0.2.21
 social-auth-core
 social-auth-app-django
