@@ -9,7 +9,7 @@ pyparsing==2.1.10
 six==1.10.0
 
 
->> C:\Users\araci\AppData\Local\Programs\Python\Python27\Scripts\django-admin.py startproject
+> C:\Users\araci\AppData\Local\Programs\Python\Python27\Scripts\django-admin.py startproject
 
 At this field i installed pycharm; which is really useful.
 
