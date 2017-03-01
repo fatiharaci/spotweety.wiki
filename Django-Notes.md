@@ -29,6 +29,7 @@ Everything is an app on django.
 
 ### admin.py
 * lets call the classes we created here
+
 from django.contrib import admin
 from chester.models import Beer, Brewery
 
