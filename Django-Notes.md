@@ -31,11 +31,13 @@ Everything is an app on django.
 * lets call the classes we created here
 
 > from django.contrib import admin
+
 > from chester.models import Beer, Brewery
 
 * then lets register them to our db
 
 > admin.site.register(Beer)
+
 > admin.site.register(Brewery)
 
 
