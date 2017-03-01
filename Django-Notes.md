@@ -1,0 +1,25 @@
+cd C:\Users\araci\AppData\Local\Programs\Python\Python27\Scripts
+.\pip.exe install django
+
+PS C:\Users\araci\AppData\Local\Programs\Python\Python27\Scripts> .\pip.exe freeze
+appdirs==1.4.2
+Django==1.10.5
+packaging==16.8
+pyparsing==2.1.10
+six==1.10.0
+
+
+>> C:\Users\araci\AppData\Local\Programs\Python\Python27\Scripts\django-admin.py startproject
+
+At this field i installed pycharm; which is really useful.
+
+Django runs on MVC Model View Controller
+
+Everything is an app on django.
+
+
+>> python manage.py startapp chester
+
+
+
+
