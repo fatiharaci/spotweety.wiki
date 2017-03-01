@@ -25,13 +25,12 @@ Everything is an app on django.
 * we just created an app called chester; lets try classes under models.py
 * django creates required db tables and etc...
 
-> tools > Run manage.py tas
-k> migrate --> this migrates changes to db
+> tools > Run manage.py task> migrate --> this migrates changes to db
 
 ### admin.py
 * lets call the classes we created here
-- from django.contrib import admin
-- from chester.models import Beer, Brewery
+from django.contrib import admin
+from chester.models import Beer, Brewery
 
 * then lets register them to our db
 - admin.site.register(Beer)
