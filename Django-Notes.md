@@ -30,12 +30,13 @@ Everything is an app on django.
 ### admin.py
 * lets call the classes we created here
 
-from django.contrib import admin
-from chester.models import Beer, Brewery
+> from django.contrib import admin
+> from chester.models import Beer, Brewery
 
 * then lets register them to our db
-- admin.site.register(Beer)
-- admin.site.register(Brewery)
+
+> admin.site.register(Beer)
+> admin.site.register(Brewery)
 
 
 * it is time to restart
