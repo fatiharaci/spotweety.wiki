@@ -43,6 +43,9 @@ Everything is an app on django.
 
 * it is time to restart
 
+> manage.py makemigrations
+> manage.py migrate
+
 
 
 
