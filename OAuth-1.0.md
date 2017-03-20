@@ -1,5 +1,3 @@
-#OAuth 1.0
-
 There are 2 forms of authentiation:
 
 ## User authentication
@@ -21,3 +19,5 @@ Retrieve any user information; And it won’t be able to:
 * Search for users;
 * Use any geo endpoint;
 * Access DMs or account credentials;
+
+more info: https://dev.twitter.com/oauth/application-only
