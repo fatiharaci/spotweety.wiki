@@ -1,10 +1,11 @@
 # SpoTweety
 SpotTweety is a web application which is planned, designed and implemented for Software Development Practice (SWE 573) 2017 Spring project. 
 
-SpoTweety uses Twitter API as a data source. It collects tweets from Twitter which is shared via any Spotify App. After analyzing the data it shows the most popular songs of that area depending on the share rate.
-**Author**: Fatih Aracı
-**Repository**: https://github.com/fatiharaci/Spring2017Swe573
-**Note**: Please ask any change requests on Github’s issue tracker.
+SpoTweety uses Twitter API as a data source. It collects tweets from Twitter which is shared via any Spotify App. After analyzing the data it shows the most popular songs of that area depending on the share rate. <br/>
+<br/>
+**Author**: Fatih Aracı <br/>
+**Repository**: https://github.com/fatiharaci/Spring2017Swe573 <br/>
+**Note**: Please ask any change requests on Github’s issue tracker. <br/>
 
 
 ## Functional Requirements
