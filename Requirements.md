@@ -8,11 +8,11 @@ SpoTweety uses Twitter API as a data source. It collects tweets from Twitter whi
 
 
 ## Functional Requirements
-1.	User Accesability
-1.1.	Any user shall be able to access the web page. No login required.
-2.	Top Songs Search Operations
-2.1.	User shall enter location info as coordinates.
-2.2.	User shall be able to select location in order to provide coordinates.
+1.	User Accesability <br/>
+1.1.	Any user shall be able to access the web page. No login required. <br/>
+2.	Top Songs Search Operations <br/>
+2.1.	User shall enter location info as coordinates. <br/>
+2.2.	User shall be able to select location in order to provide coordinates. <br/>
 2.3.	User shall be able to see trend of songs for a given time-line.
 3.	Collected Data Operations
 3.1.	System shall be able to analyze any tweet collected.
