@@ -1,11 +1,13 @@
-SpoTweety
+# SpoTweety
 SpotTweety is a web application which is planned, designed and implemented for Software Development Practice (SWE 573) 2017 Spring project. 
 
 SpoTweety uses Twitter API as a data source. It collects tweets from Twitter which is shared via any Spotify App. After analyzing the data it shows the most popular songs of that area depending on the share rate.
-Author: Fatih Aracı
-Repository: https://github.com/fatiharaci/Spring2017Swe573
-Note: Please ask any change requests on Github’s issue tracker.
-Functional Requirements
+**Author**: Fatih Aracı
+**Repository**: https://github.com/fatiharaci/Spring2017Swe573
+**Note**: Please ask any change requests on Github’s issue tracker.
+
+
+## Functional Requirements
 1.	User Accesability
 1.1.	Any user shall be able to access the web page. No login required.
 2.	Top Songs Search Operations
@@ -19,7 +21,9 @@ Functional Requirements
 4.	Results
 4.1.	User shall be able to see the top 20 popular songs as a list.
 4.2.	User shall be able to listen the songs directly from the list.
-Non-functional requirements
+
+
+## Non-functional requirements
 1.	The system shall be both resource-efficient and scalable. That is, as the number of users increases, the system, by adding new resources,  should work as if there is only one user. This scalability should be satisfied in a distributed manner. 
 2.	The system should be usable. In other words, users should not need to be trained to use the system. 
 3.	The system should adopt and follow certain quality standards such as W3C Html/XHtml Markup Standards, most common coding/documenting styles(for instance PEP8 for Python)
