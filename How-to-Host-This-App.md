@@ -20,10 +20,11 @@ source /opt/myenv/bin/activate
 You should see thah this added to your beginning of your terminal prompt (myenv)root@ubuntu:~#
 
 
-### Step Three: Install Django and Django-REST
+### Step Three: Install Django and Django-REST - corsheaders - 
 ```
 pip install django
 pip install djangorestframework
+pip install django-cors-headers
 ```
 
 
@@ -47,6 +48,7 @@ Gunicorn is a very powerful Python WSGI HTTP Server. Since it is a Python packag
 ```
 source /opt/myenv/bin/activate
 pip install gunicorn
+
 ```
 
 ### Step Eight: Create a Django Project
@@ -83,3 +85,32 @@ server {
     }
 }
 
+/etc/nginx/sites-enabled like this:
+
+cd /etc/nginx/sites-enabled
+Once there, run this command:
+
+sudo ln -s ../sites-available/myproject
+
+
+Now edit your database settings to look like the following, using your database name, user, and password instead of the ones shown below:
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.psycopg2', # Add 'postgresql_psycopg2', 'mysql', 'sqlite3' or 'oracle'.
+        'NAME': 'mydb',                      # Or path to database file if using sqlite3.
+        # The following settings are not used with sqlite3:
+        'USER': 'myuser',
+        'PASSWORD': 'password',
+        'HOST': '',                      # Empty for localhost through domain sockets or '127.0.0.1' for localhost through TCP.
+        'PORT': '',                      # Set to empty string for default.
+    }
+}
+Now edit your static files settings:
+
+STATIC_ROOT = '/opt/myproject/static/'
+
+STATIC_URL = '/static/'
+
+
+python manage.py collectstatic
