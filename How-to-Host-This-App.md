@@ -20,11 +20,12 @@ source /opt/myenv/bin/activate
 You should see thah this added to your beginning of your terminal prompt (myenv)root@ubuntu:~#
 
 
-### Step Three: Install Django and Django-REST - corsheaders - 
+### Step Three: Install Django and Django-REST - corsheaders - twython
 ```
 pip install django
 pip install djangorestframework
 pip install django-cors-headers
+pip install twython
 ```
 
 
