@@ -115,3 +115,11 @@ STATIC_URL = '/static/'
 
 
 python manage.py collectstatic
+
+
+
+/etc/nginx/sites-available/default
+
+sudo service nginx restart
+
+
