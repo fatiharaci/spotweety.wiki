@@ -27,5 +27,22 @@ pip install djangorestframework
 ```
 
 
+### Step Four: Install PostgreSQL
+Since we don't need our virtualenv active for this part, run the following command to deactivate:
+```
+deactivate
+sudo apt-get install libpq-dev python-dev
+sudo apt-get install postgresql postgresql-contrib
+```
 
+### Step Five: Install NGINX
+NGINX is an incredibly fast and light-weight web server. We will use it to serve up our static files for our Django app. To install it just run this command:
 
+sudo apt-get install nginx
+
+### Step Six: Install Gunicorn
+Gunicorn is a very powerful Python WSGI HTTP Server. Since it is a Python package we need to first activate our virtualenv to install it. Here is how we do that:
+```
+source /opt/myenv/bin/activate
+pip install gunicorn
+```
